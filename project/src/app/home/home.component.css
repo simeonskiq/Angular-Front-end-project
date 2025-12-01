@@ -1,0 +1,253 @@
+.container {
+  margin-top: 2em;
+  padding: 20px;
+  background-color: #e6e6e6;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  margin-bottom: 23em;
+}
+
+h2 {
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.table {
+  margin-top: 20px;
+  border-collapse: collapse;
+  width: 100%;
+}
+
+.table th, .table td {
+  padding: 12px;
+  border: 1px solid #ddd;
+  text-align: left;
+}
+
+.table th {
+  background-color: #f0f0f0;
+  font-weight: bold;
+}
+
+.table td {
+  background: #fff;
+}
+
+.table-hover > tbody > tr:hover > td {
+  background-color: #f9f9f9;
+}
+
+.table thead > tr > th {
+  border-bottom: 2px solid #ddd;
+}
+
+.table tbody > tr > td:first-child,
+.table thead > tr > th:first-child {
+  padding-left: 20px;
+}
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.page-button {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  margin: 0 5px;
+  font-size: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  border: 1px solid #ddd;
+  background-color: #f8f9fa;
+  color: #333;
+}
+
+.page-button.active {
+  background-color: #007bff;
+  color: white;
+  border: 1px solid #007bff;
+}
+
+.photo-container {
+  width: 80px;
+  height: 80px;
+  overflow: hidden;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid #ddd;
+  background-color: #f8f9fa;
+}
+
+.user-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.btn {
+  margin-right: 10px;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+}
+
+.btn-icon i {
+  margin: 0;
+  font-size: 18px;
+}
+
+.btn {
+  margin-right: 10px; 
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  white-space: nowrap; 
+}
+
+.btn-primary {
+  background-color: #007bff;
+  color: white;
+}
+
+.btn-danger {
+  background-color: #dc3545;
+  color: white;
+}
+
+.btn-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-success {
+  background-color: #28a745;
+  border-color: #28a745;
+  color: #fff;
+}
+
+.modal-content {
+  border-radius: 8px;
+}
+
+.modal-header, .modal-footer {
+  border-bottom: 1px solid #ddd;
+}
+
+.modal-body {
+  font-size: 16px;
+}
+
+.fas {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+}
+
+@media (max-width: 1200px) {
+  .container {
+    margin-bottom: 10em; 
+  }
+
+  .table th, .table td {
+    padding: 8px; 
+  }
+
+  .photo-container {
+    width: 60px;
+    height: 60px; 
+  }
+}
+
+@media (max-width: 992px) {
+  .container {
+    padding: 15px; 
+  }
+
+  .btn {
+    font-size: 12px; 
+    padding: 6px 10px; 
+  }
+
+  .table th, .table td {
+    font-size: 14px; 
+  }
+
+  .pagination {
+    flex-wrap: wrap; 
+  }
+
+  .page-button {
+    width: 32px;
+    height: 32px; 
+    font-size: 14px; 
+  }
+
+  .photo-container {
+    width: 50px;
+    height: 50px; 
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    margin-bottom: 5em; 
+    padding: 10px; 
+  }
+
+  .btn {
+    font-size: 12px; 
+    padding: 6px 8px; 
+  }
+
+  .table th, .table td {
+    padding: 6px; 
+    font-size: 12px; 
+  }
+
+  .photo-container {
+    width: 40px;
+    height: 40px; 
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 5px;
+  }
+
+  .btn {
+    font-size: 10px; 
+    padding: 4px 8px; 
+  }
+
+  .table th, .table td {
+    font-size: 10px; 
+  }
+
+  .photo-container {
+    width: 30px;
+    height: 30px; 
+  }
+
+  .page-button {
+    width: 28px;
+    height: 28px; 
+    font-size: 12px; 
+  }
+}

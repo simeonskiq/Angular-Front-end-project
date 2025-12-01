@@ -1,0 +1,13 @@
+Instructions for starting the application
+
+1.Extract the project folder.
+2.Open the project folder in Visual Studio Code(VSC)
+3.Open a new Terminal and type 'cd project'
+4.After that type 'ng serve --open'
+
+Инструкции за стартиране на приложението
+
+1. Извлечете папката на проекта.
+2. Отворете папката на проекта в Visual Studio Code (VSC)
+3. Отворете нов терминал и напишете „cd project“
+4. След това напишете 'ng serve --open'
